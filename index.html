@@ -1371,15 +1371,22 @@
         </div>
       </div>
 
-      <div class="grid-2" style="margin-top: var(--sp-xl);">
+      <div class="grid-3" style="margin-top: var(--sp-xl);">
         <div class="lf-card reveal d5">
-          <h3>Stack Principal</h3>
+          <h3>Stack &amp; Bibliotecas</h3>
           <p>
             <span class="tech-tag">React Native 0.88.1</span>
             <span class="tech-tag">Expo SDK 58</span>
             <span class="tech-tag">React 19.3</span>
             <span class="tech-tag">TypeScript ~6.0 (strict)</span>
             <span class="tech-tag">@react-navigation 6</span>
+          </p>
+        </div>
+        <div class="lf-card reveal d5">
+          <h3>Navegação &amp; 16 Telas</h3>
+          <p>
+            <strong>Stack:</strong> Onboarding, Lock, MainTabs, OrderForm, OrderDetail, Camera, PhotoViewer, VehicleDetail, Cockpit e Notifications.<br/>
+            <strong>5 Tabs:</strong> Início, Serviços, Veículos, Clientes e Ajustes.
           </p>
         </div>
         <div class="lf-card reveal d6">
@@ -1407,6 +1414,7 @@
             <li><span class="tech-tag">expo-file-system</span> armazenamento privado de fotos e backups.</li>
             <li><span class="tech-tag">react-native-view-shot</span> renderização de colagens.</li>
           </ul>
+          <p style="font-size:13.5px; color:var(--primary); margin-top:10px; font-weight:600;">UX: vistoria rápida sem sair da câmera e sem poluir a galeria pessoal.</p>
         </div>
 
         <div class="lf-card reveal d4">
@@ -1416,6 +1424,7 @@
             <li><span class="tech-tag">expo-secure-store</span> Keychain (iOS) / Keystore (Android) para hash do PIN e sessão.</li>
             <li><span class="tech-tag">expo-crypto</span> geração de UUIDs e entropia criptográfica (CSPRNG) para salt do PBKDF2.</li>
           </ul>
+          <p style="font-size:13.5px; color:var(--primary); margin-top:10px; font-weight:600;">UX: resposta instantânea offline e proteção do caixa com PIN seguro.</p>
         </div>
 
         <div class="lf-card reveal d5">
@@ -1426,6 +1435,7 @@
             <li><span class="tech-tag">expo-print</span> &amp; <span class="tech-tag">expo-sharing</span> geração e envio de PDFs.</li>
             <li><span class="tech-tag">expo-clipboard</span> &amp; <span class="tech-tag">expo-document-picker</span> cópia de mídia e seleção de backup.</li>
           </ul>
+          <p style="font-size:13.5px; color:var(--primary); margin-top:10px; font-weight:600;">UX: confirmação tátil com luvas e envio de recibos/relatórios em 1 toque.</p>
         </div>
       </div>
     </section>
@@ -1503,12 +1513,81 @@
       </div>
     </section>
 
-    <!-- SLIDE 11: VÍDEO DEMONSTRATIVO -->
+    <!-- SLIDE 11: IA NO DESENVOLVIMENTO (AGENTES, MODELOS & SKILLS) -->
+    <section class="slide" data-title="IA &amp; Skills">
+      <span class="eyebrow reveal d1">Engenharia Assistida por IA</span>
+      <h2 class="slide-title reveal d2">Agentes de IA, Modelos &amp; <span class="accent">Skills</span></h2>
+      <p class="subtitle reveal d3">
+        Como agentes de IA e skills aceleraram a construção do app, mantendo a operação diária no pátio 100% offline e determinística.
+      </p>
+
+      <div class="grid-3">
+        <div class="lf-card reveal d3">
+          <h3><span class="icon-badge" data-icon="cpu"></span> Agentes &amp; Contexto</h3>
+          <p>Desenvolvimento guiado por agentes autônomos (<strong>Antigravity / Gemini</strong>) ancorados em <span class="tech-tag">AGENTS.md</span> e <span class="tech-tag">SPEC.md</span>.</p>
+          <ul>
+            <li>Garantia da arquitetura <strong>Screen → Service → Repository</strong>.</li>
+            <li>Tipagem rigorosa (<span class="tech-tag">TypeScript strict</span>) e auditoria de segurança criptográfica.</li>
+          </ul>
+        </div>
+
+        <div class="lf-card reveal d4">
+          <h3><span class="icon-badge" data-icon="sparkles"></span> Skills Especializadas</h3>
+          <p>Uso de skills técnicas dedicadas para integrar ecossistema mobile, nuvem e identidade visual sem retrabalho.</p>
+          <ul>
+            <li><strong>Cloudflare Workers &amp; D1:</strong> backend de licenciamento e webhooks Asaas.</li>
+            <li><strong>Design System &amp; Pitch:</strong> conversão de tokens (<span class="tech-tag">tokens.ts</span>) com alvos táteis de 48dp.</li>
+          </ul>
+        </div>
+
+        <div class="lf-card reveal d5">
+          <h3><span class="icon-badge" data-icon="shield-check"></span> Impacto na UX do Produto</h3>
+          <p>Acelerou a entrega de <strong>16 telas</strong>, <strong>20 serviços de domínio</strong> e proteção anti-adulteração offline.</p>
+          <ul>
+            <li>Alertas e insights financeiros usam heurísticas locais em SQLite.</li>
+            <li>Zero dependência de rede ou latência de LLM durante a lavagem.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 12: MELHORIAS FUTURAS -->
+    <section class="slide" data-title="Melhorias Futuras">
+      <span class="eyebrow reveal d1">Roadmap &amp; Evolução</span>
+      <h2 class="slide-title reveal d2">Melhorias <span class="accent">Futuras</span></h2>
+      <p class="subtitle reveal d3">
+        Extensões planejadas para ampliar a automação no pátio, a colaboração da equipe e a fidelização de clientes.
+      </p>
+
+      <div class="grid-2">
+        <div class="lf-card reveal d3">
+          <h3><span class="icon-badge" data-icon="camera"></span> OCR de Placas &amp; IA na Vistoria</h3>
+          <p>Reconhecimento automático de placas Mercosul pela câmera no check-in e detecção assistida de riscos/avarias pré-existentes nas fotos de entrada.</p>
+        </div>
+
+        <div class="lf-card reveal d4">
+          <h3><span class="icon-badge" data-icon="users"></span> Operação Multi-Aparelho</h3>
+          <p>Sincronização em tempo real entre recepção e lavadores no mesmo pátio para atualizar status das OS e fila de entrega simultaneamente.</p>
+        </div>
+
+        <div class="lf-card reveal d5">
+          <h3><span class="icon-badge" data-icon="bar-chart"></span> Comissões &amp; Estoque de Insumos</h3>
+          <p>Cálculo automático de comissão por lavador e baixa inteligente de insumos (shampoo, cera, microfibra) vinculada ao catálogo de serviços.</p>
+        </div>
+
+        <div class="lf-card reveal d6">
+          <h3><span class="icon-badge" data-icon="rocket"></span> Agendamento &amp; Fidelidade</h3>
+          <p>Portal leve para o cliente agendar horário, acompanhar o status da lavagem em tempo real e acumular pontos de retorno automático.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 13: VÍDEO DEMONSTRATIVO -->
     <section class="slide" data-title="Vídeo Demo">
       <span class="eyebrow reveal d1">Demonstração Prática</span>
       <h2 class="slide-title reveal d2">LavaFlow em <span class="accent">Ação</span></h2>
       <p class="subtitle reveal d3">
-        Fluxo completo gravado direto no dispositivo: abertura de OS, vistoria fotográfica, envio no WhatsApp e painel financeiro.
+        Fluxo completo gravado em dispositivo físico real: abertura de OS, vistoria fotográfica, envio no WhatsApp e painel financeiro.
       </p>
 
       <div class="video-layout">
@@ -1604,6 +1683,10 @@
       'clock': '<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>',
       'cloud': '<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>',
       'credit-card': '<rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/>',
+      'cpu': '<rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/>',
+      'sparkles': '<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/>',
+      'users': '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+      'rocket': '<path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>',
     };
 
     document.querySelectorAll('[data-icon]').forEach((el) => {
